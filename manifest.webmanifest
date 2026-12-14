@@ -1,0 +1,10 @@
+{
+ "id":"./","name":"Chordroom 和弦練習室","short_name":"Chordroom","lang":"zh-Hant",
+ "description":"本機曲庫、逐拍和弦與歌詞練習",
+ "start_url":"./","scope":"./","display":"standalone",
+ "background_color":"#121216","theme_color":"#121216",
+ "icons":[
+ {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+ {"src":"icon-512.png","sizes":"512x512","type":"image/png"},
+ {"src":"maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]
+}
